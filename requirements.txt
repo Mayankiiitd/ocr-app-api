@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ultralytics
+torch
+opencv-python-headless
+easyocr
+pytesseract
+pillow
+requests
+numpy
